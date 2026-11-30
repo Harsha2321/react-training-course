@@ -3,7 +3,9 @@ import Header from "./components/Header";
 import ProductList from "./components/ProductList";
 import OrderDetail from "./components/OrderDetail";
 import CustomerDetail from "./components/CustomerDetail";
+import Party from "./components/Party";
 import Footer from "./components/Footer";
+import Todo from "./pages/Todo";
 
 // importing all the components we created in the components folder to use in the app.jsx file
 
@@ -54,12 +56,26 @@ function App() {
     status: "Delivered"
   };
 
+  const party = {
+    Partyid: 14567,
+    PartyName: "SunDown",
+    PartyVenue: "Bangalore",
+    PartyTime: "7:30 PM",
+    PartyGuest: "Tim cook"
+  }
+
   return (
     <>
 
       {/* adding header component */}
 
-      <Header />
+      <Header 
+      Sundown={party}/>
+
+      <Todo />
+
+      <Party 
+      Sundown={party} />
 
       <div className="app-container">
 
@@ -85,12 +101,15 @@ function App() {
         {/* passing the props to the order detail child component */}
 
         <OrderDetail
-          OrderID={order.OrderID}
-          Product={order.Product}
-          Quantity={order.Quantity}
-          status={order.status} />
+          OrderI={order}
+          // Product={order.Product}
+          // Quantity={order.Quantity}
+          // status={order.status}
+           />
 
       </div>
+
+      
 
       {/* adding footer component */}
 

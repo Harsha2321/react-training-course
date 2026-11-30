@@ -49,6 +49,17 @@ function TodoList() {
         );
     };
 
+    // Todo Statistics
+    const totalTasks = todos.length;
+
+    const completedTasks = todos.filter(
+        (todo) => todo.completed
+    ).length;
+
+    const pendingTasks = todos.filter(
+        (todo) => !todo.completed
+    ).length;
+
     return (
         <div>
             <h1>My Todo List</h1>
@@ -62,6 +73,7 @@ function TodoList() {
 
             <button onClick={addTask}>Add Task</button>
 
+            {/* Display Todo List */}
             <ul>
                 {todos.map((todo) => (
                     <li key={todo.id}>
@@ -87,6 +99,15 @@ function TodoList() {
                     </li>
                 ))}
             </ul>
+
+            {/* Todo Summary */}
+            <h2>Task Summary</h2>
+
+            <p>Total Tasks: {totalTasks}</p>
+
+            <p>Completed Tasks: {completedTasks}</p>
+
+            <p>Pending Tasks: {pendingTasks}</p>
 
         </div>
     );

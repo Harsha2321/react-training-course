@@ -1,0 +1,110 @@
+/* Main Todo container */
+.todo-list-container {
+  max-width: 650px;
+  margin: 10px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 18px;
+}
+
+/* Main heading */
+.todo-list-container h2 {
+  text-align: center;
+  color: #333;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+/* Input section */
+.todo-input-container {
+display: flex;
+justify-content: space-between;
+gap:8px;
+  margin-bottom: 30px;
+}
+
+.todo-input-container input {
+  flex: 1;
+  padding: 13px 15px;
+  border: 2px solid #ddd;
+  font-size: 15px;
+}
+
+
+/* Add button */
+.add-todo-button {
+  padding: 13px 18px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Task list heading */
+.todo-items-container h3 {
+  color: #444;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 12px;
+}
+
+/* Task list */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Individual task */
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: #f7f8fc;
+  border: 1px solid #e5e7eb;
+}
+
+/* Checkbox */
+.task-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+
+  accent-color: #667eea;
+}
+
+/* Task text */
+.task-item p {
+  flex: 1;
+  margin: 0;
+  color: #333;
+  font-size: 15px;
+}
+
+/* Delete button */
+.task-item button {
+  padding: 8px 13px;
+  background: #cd4a4c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Statistics section */
+.todo-stats {
+
+  margin-top: 30px;
+}
+
+.todo-stats p {
+  margin: 0;
+  padding: 15px 8px;
+  text-align: center;
+  background: #f0f2ff;
+  color: #4c5fd5;
+  border-radius: 10px;
+  font-size: 14px;
+}

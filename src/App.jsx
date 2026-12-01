@@ -1,4 +1,5 @@
-import Profile from "./components/profile";
+import Profile from "./components/profile.jsx";
+import ToDo from "./components/toDo.jsx";
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
           Department: "SFCC",
         }}
       ></Profile>
+      <ToDo></ToDo>
     </article>
   );
 }

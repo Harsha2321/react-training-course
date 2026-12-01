@@ -1,0 +1,139 @@
+/* Main container */
+.todo-container {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.todo-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.todo-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.todo-container label {
+  font-size: 16px;
+  font-weight: bold;
+  color: #444;
+}
+
+.todo-container input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.todo-container input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 5px rgba(99, 102, 241, 0.3);
+}
+
+/* Buttons */
+.todo-container button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Add button */
+.todo-container form button {
+  background: #6366f1;
+  color: white;
+}
+
+.todo-container form button:hover {
+  background: #4f46e5;
+}
+
+/* Todo list */
+.todo-container ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.todo-container li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px;
+  margin-bottom: 12px;
+  background: #f8fafc;
+  border-radius: 9px;
+  color: #333;
+  border: 1px solid #e5e7eb;
+}
+
+/* Task text */
+.todo-container li .task-name {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+/* Completed task */
+.todo-container li.completed .task-name {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* Remove button */
+.todo-container li button:first-of-type {
+  background: #ef4444;
+  color: white;
+}
+
+.todo-container li button:first-of-type:hover {
+  background: #dc2626;
+}
+
+/* Finish / ReOpen button */
+.todo-container li.completed button:last-of-type {
+  background: #4f5552;
+  color: white;
+}
+
+.todo-container li.completed button:last-of-type:hover {
+  background: #101010;
+}
+
+/* Finish / ReOpen button */
+.todo-container li button:last-of-type {
+  background: #22c55e;
+  color: white;
+}
+
+.todo-container li button:last-of-type:hover {
+  background: #16a34a;
+}
+
+/* Responsive design */
+@media (max-width: 550px) {
+  .todo-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .todo-container li {
+    gap: 8px;
+  }
+}

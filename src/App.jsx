@@ -1,12 +1,15 @@
-import "./App.css";
-import List from "./List";
-import Profile from "./Profile";
+import Profile from "./components/profile";
 
 function App() {
   return (
     <article>
-      <Profile />
-      <List />
+      <Profile
+        user={{
+          Name: "Dheesna",
+          Role: "Salesforce Developer",
+          Department: "SFCC",
+        }}
+      ></Profile>
     </article>
   );
 }

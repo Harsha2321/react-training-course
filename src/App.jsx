@@ -1,5 +1,7 @@
-import Profile from "./components/profile.jsx";
+import { CounterProvider } from "./components/counterCompnent.jsx";
 import ToDo from "./components/toDo.jsx";
+import Profile from "./components/profile.jsx";
+import CounterComponent from "./components/counterCompnent.jsx";
 
 function App() {
   return (
@@ -12,6 +14,12 @@ function App() {
         }}
       ></Profile>
       <ToDo></ToDo>
+      <CounterProvider>
+        <div>
+          <h1>React Counter Application</h1>
+          <CounterComponent />
+        </div>
+      </CounterProvider>
     </article>
   );
 }

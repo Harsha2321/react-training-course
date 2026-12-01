@@ -1,13 +1,16 @@
-
 import ComponentA from "./components/ComponentA";
 import ComponentB from "./components/ComponentB";
 import ComponentC from "./components/ComponentC";
 
 import TodoList from "./components/TodoList";
 
-function App() {
+import { CounterProvider } from "./context/CounterContext";
+import CounterDisplay from "./components/CounterDisplay";
+import CounterControls from "./components/CounterControls";
+import CounterSummary from "./components/CounterSummary";
 
-    /*
+function App() {
+  /*
     import ComponentA from "./components/ComponentA";
     import ComponentB from "./components/ComponentB";
     import ComponentC from "./components/ComponentC";
@@ -34,18 +37,25 @@ function App() {
     ];
     */
 
-    return (
-        <div>
-            {/* 
+  return (
+    <div>
+      {/*
             <h1>React Parent and Child Components</h1>
             <ComponentA students={students} />
             <ComponentB employees={employees} />
             <ComponentC products={products} />
             */}
 
-            <TodoList />
+      {/* <TodoList /> */}
+      <CounterProvider>
+        <div className="card">
+          <CounterDisplay />
+          <CounterControls />
+          <CounterSummary />
         </div>
-    );
+      </CounterProvider>
+    </div>
+  );
 }
 
 export default App;

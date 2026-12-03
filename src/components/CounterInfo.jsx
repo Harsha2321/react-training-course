@@ -7,10 +7,16 @@ export default function CounterInfo() {
 
   return (
     <div className="counter-info"> 
-        <h1>Counter Info</h1>
+        <div>
+          <h1>Counter Info</h1>
         <h2>Component</h2>
         <br></br>
         <p>Counter Value : {count} </p>   
+        </div>
+
+        <div className="right-info"> 
+          <p>To see how the useEffect works, open the console </p>
+        </div>
      </div>
   )
 }

@@ -1,52 +1,29 @@
+import { useContext } from "react";
+import { UserContext } from "./UserContext";
+
 export default function Profile() {
-  const avatar = "https://react.dev/images/docs/scientists/7vQD0fPs.jpg";
-  const description = "Gregorio Y. Zara";
+  const info = useContext(UserContext);
+
   return (
-   <>
-    <Avatar
-        size={100}
-        person={{
-          name: 'Katsuko Saruhashi',
-          imageId: 'YfeOqp2'
-        }}
-      />
-       <Avatar
-        size={80}
-        person={{
-          name: 'Aklilu Lemma',
-          imageId: 'OKS67lh'
-        }}
-      />
-      <Avatar
-        size={50}
-        person={{
-          name: 'Lin Lanying',
-          imageId: '1bX5QH6'
-        }}
-      />
-      
-   </>
+    <>
+      <h1>Name: {info.name}</h1>
+      <User  />
+    </>
   );
 }
 
-
-function Avatar({ person, size }) {
-  return (
-    <img
-      className="avatar"
-      src={getImageUrl(person)}
-      alt={person.name}
-      width={size}
-      height={size}
-    />
-  );
+export function User(){
+    const info = useContext(UserContext);
+  return(
+    <>
+     <h2>Company: {info.company}</h2>
+    <USerChild />
+    </>
+  )
 }
 
-function getImageUrl(person, size = 's') {
-  return (
-    'https://react.dev/images/docs/scientists/' +
-    person.imageId +
-    size +
-    '.jpg'
-  );
+export function USerChild (){
+  return(
+    <>Child</>
+  )
 }

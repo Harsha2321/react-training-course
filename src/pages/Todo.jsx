@@ -26,11 +26,12 @@ export default function Todo() {
     } : items
     ))
   }
-const handleDeleteTask = (id) => {
+const handleDeleteTask = (id, text) => {
   setTodoTasks(
     TodoTasks.filter((item) => item.id !== id)
   );
-
+alert("Task-" + text + " Deleted Successfully!");
+      return;
 };
 const totalTasks = TodoTasks.length;
 
@@ -78,7 +79,7 @@ const pendingTasks = TodoTasks.filter(
       >
         {item.text}
       </p>
-      <button onClick={() => handleDeleteTask(item.id)}>
+      <button onClick={() => handleDeleteTask(item.id, item.text)}>
         Delete
       </button>
         </div>

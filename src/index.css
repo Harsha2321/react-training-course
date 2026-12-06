@@ -74,9 +74,11 @@ h2 {
 }
 
 h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
+  font-size: 50px;
+  margin: 0 0 30px 0;
+  text-decoration: underline;
+  color: lightgreen;
+  line-height: 1;
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
@@ -87,6 +89,7 @@ h2 {
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
+  color: lightgrey;
   @media (max-width: 1024px) {
     font-size: 20px;
   }
@@ -108,4 +111,61 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.assignment-section {
+  border: 1px solid lightblue;
+  padding: 20px;
+  margin: 10px 20px 30px;
+  border-radius: 20px;
+}
+
+.section-wrapper {
+  margin-bottom: 20px;
+
+  h3 {
+    text-decoration: underline;
+  }
+}
+
+.form-section {
+  display: flex;
+  padding: 20px 0;
+  gap: 15px;
+  justify-content: center;
+}
+
+input {
+  padding: 5px;
+}
+
+input[type="checkbox"] {
+  margin: 0;
+  width: 25px;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+
+  span {
+    color: lightblue;
+    font-size: 18px;
+    font-weight: bold;
+  }
+}
+
+.todos {
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.todo-wrapper {
+  display: flex;
+  gap: 20px;
+
+  input[type="checkbox"] {
+    width: 15px;
+  }
 }
